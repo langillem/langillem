@@ -14,19 +14,3 @@ Data-Driven Reliability: My background in mechanical systems gives me a unique e
 
 Adaptability & Grit: Transitioning to software engineering at 73 isn't just a career change; it’s a testament to my commitment to lifelong learning and my ability to master complex new architectures quickly.
 
-🚀 Technical Focus
-Data Analytics: Leveraging Python and SQL to find efficiencies and predict system failures before they happen.
-
-3D Graphics & Rendering: Exploring the intersection of C++, OpenGL, and 3D transformations to visualize complex systems.
-
-Industrial IoT: Interested in how software can extend the life and efficiency of the machinery that powers our world.
-
-⚡ Quick Stats (The Bio Version)
-CS Student & Data Analytics Enthusiast | 40+ Years in Industrial Machinery Repair | Translating decades of mechanical logic into Python, C++, and OpenGL. | Graduating Fall 2026.
-
-Tips for your GitHub Profile:
-The "Pinned" Repos: Make sure your OpenGL projects and any Data Analytics scripts are pinned to the top.
-
-Documentation: In your project READMEs, add a "Mechanical Context" note if applicable. For example: "This 3D mesh project uses the same coordinate logic I used to align industrial rollers for decades."
-
-Profile Image: A professional but approachable photo goes a long way. If you have a photo of yourself working on machinery alongside a photo of you at a computer, that visual "story" is incredibly memorable for recruiters.
